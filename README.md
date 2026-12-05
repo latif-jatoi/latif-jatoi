@@ -71,13 +71,6 @@ My learning direction is to strengthen backend engineering first, then apply tha
 - **Keep it clear:** I value simple solutions, readable code, and useful documentation.
 - **Build honestly:** I distinguish what I've implemented from what I'm still learning.
 
-## 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=developer-aazar&show_icons=true&hide_border=true&theme=tokyonight" height="155" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=developer-aazar&layout=compact&hide_border=true&theme=tokyonight" height="155" alt="Most used languages" />
-</p>
-
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=developer-aazar&style=flat-square&color=2563eb&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
