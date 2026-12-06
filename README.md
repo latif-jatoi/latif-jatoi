@@ -71,8 +71,5 @@ My learning direction is to strengthen backend engineering first, then apply tha
 - **Keep it clear:** I value simple solutions, readable code, and useful documentation.
 - **Build honestly:** I distinguish what I've implemented from what I'm still learning.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=developer-aazar&style=flat-square&color=2563eb&label=PROFILE+VIEWS" alt="Profile views" />
-</p>
 
 <p align="center"><i>Learn by building. Improve by debugging. Build useful software.</i></p>
