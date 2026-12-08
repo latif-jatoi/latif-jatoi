@@ -9,7 +9,7 @@
       <h3>AI Engineering · Python Backend Development · AI Agents &amp; RAG</h3>
       <p>I'm an IT undergraduate focused on building AI-powered applications and reliable backend systems. I enjoy turning ideas into practical software, understanding how things work, and improving them through hands-on development.</p>
       <p>
-        <a href="https://www.linkedin.com/in/abdul-latif-jatoi-a9115a3b8/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+        <a href="https://www.linkedin.com/in/latif-jatoi-78822b452/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
         <a href="mailto:aazarjatoi.work@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
         <a href="https://github.com/developer-aazar"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
       </p>
